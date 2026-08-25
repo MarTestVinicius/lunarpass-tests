@@ -1,0 +1,48 @@
+botão buscar missões
+
+- possui a tag button e o texto "Buscar missões", o que já é o suficiente para construir um bom locator.
+
+Checbox de base lunares
+
+- possui texto no span na qual eu consigo indentificar a base e com \.. do xpath chegar no label para encontrar o botão, se tiver ID seria mais prático.
+
+
+Caixa de Seleção para ordenar data de missões
+
+- Select simples do html com options e também poussui ID("home-mission-sort")
+
+## Página de Resultados (/missions)
+
+Botão refinar
+
+- Possui a tag html button e o texto "Refinar", o que  já é o suficienete para construir um bom locator
+
+- O filtro de bases Lunares ja tem ID(#missions-base)
+
+- O filtro de "Ordenar por" já tem um id(#missions-sort)
+OBS: seria bom ter um padrão ter filtros, sobre esses comportamentos dos filtros.
+
+Lista de missões
+
+Item da missão
+- Titulo dá para automatizar.
+- descrição dá para automatizar.
+- data de ida e volta, poderia ter uma ID.
+- estadia, poderia ter um id ou outro identificador.
+- disponibilidade de acentos, poderia ter um ID.
+- A lista de missões são representadas por uma propriedade UL, seria desejado haver uma propriedade com uma informação relacionada ao código da missão.
+- O botão reservar possui no atributo href o código da missão(a[href="/booking/LP-0127A"]) o que torna o processo de automação sauve.
+
+Caixa de resultado quando não há missão disponível.
+verificar com o dev para ver se existe identificador e verificar isso com o dev.
+
+## Página da Missão (/booking/LP-0127A)
+
+- Os botões de escolha de assentos, já tem arial-label com informações relevantes, se der para colocar um ID seria otimo, mas o Arial-label já é um bom início.
+
+- Ao fazer o hover do assento, não em informações unicas que sejam possível automatizar com precisão as informações do popHover.
+
+- o resumo de informações não tem identificador unico em nem uma das informações disponíveis em tela.
+
+
+- Na sessão de reserva confirmada, cada informação relevante da passagem, pode ter um identificador exclusivo. isso facilitaria a automação dos elementos.
